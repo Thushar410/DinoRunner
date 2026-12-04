@@ -1,0 +1,8 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dino_bg_day">#FFF7F7F7</color>
+    <color name="dino_bg_night">#FF202124</color>
+    <color name="dino_fg_day">#FF535353</color>
+    <color name="dino_fg_night">#FFACACAC</color>
+</resources>

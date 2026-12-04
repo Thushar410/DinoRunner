@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden Outer Glow / Border -->
+    <path
+        android:pathData="M32,24 L76,24 A8,8 0 0,1 84,32 L84,76 A8,8 0 0,1 76,84 L32,84 A8,8 0 0,1 24,76 L24,32 A8,8 0 0,1 32,24 Z"
+        android:fillColor="#1B2438"
+        android:strokeColor="#FFD700"
+        android:strokeWidth="3" />
+    <!-- 4 Colored Dots representing Ludo Players -->
+    <!-- Red dot (top left) -->
+    <path
+        android:pathData="M40,38 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#FF3B30" />
+    <!-- Green dot (top right) -->
+    <path
+        android:pathData="M68,38 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#34C759" />
+    <!-- Yellow dot (bottom right) -->
+    <path
+        android:pathData="M68,70 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#FFCC00" />
+    <!-- Blue dot (bottom left) -->
+    <path
+        android:pathData="M40,70 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#007AFF" />
+    <!-- Center Golden Star / Crown Pips -->
+    <path
+        android:pathData="M54,54 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#FFD700" />
+</vector>
